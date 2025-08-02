@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #02569B 0%, #0175C2 50%, #13B9FD 100%);
     min-height: 100vh;
     color: #333;
 }
@@ -84,6 +84,22 @@ header h1 {
 .tech-badge:hover {
     background: rgba(255, 255, 255, 0.3);
     transform: translateY(-2px);
+}
+
+.flutter-badge {
+    background: linear-gradient(45deg, #02569B, #13B9FD);
+    border: 1px solid rgba(2, 86, 155, 0.3);
+}
+
+.dart-badge {
+    background: linear-gradient(45deg, #0175C2, #02569B);
+    border: 1px solid rgba(1, 117, 194, 0.3);
+}
+
+.powered-by {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 10px;
 }
 
 main {
@@ -371,4 +387,60 @@ code[class*="language-"] {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #a8a8a8;
+}
+
+/* Estilos específicos para Darponent.ai */
+.examples-section {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #e9ecef;
+}
+
+.examples-section h4 {
+    color: #495057;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.example-btn {
+    background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: #495057;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+}
+
+.example-btn:hover {
+    background: linear-gradient(45deg, #02569B, #0175C2);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(2, 86, 155, 0.3);
+}
+
+/* Animações Flutter */
+@keyframes flutter-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.flutter-spinner {
+    border-color: #02569B transparent #02569B transparent;
+    animation: spin 1s linear infinite, flutter-pulse 2s ease-in-out infinite;
 }

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerador de Código com IA Amazon</title>
+    <title>Darponent.ai - Gerador de Código Dart & Flutter</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -15,16 +15,24 @@
                 <i class="fas fa-trophy"></i>
                 <span>Hackathon 2025</span>
             </div>
-            <h1><i class="fab fa-aws"></i> Gerador de Código com IA Amazon</h1>
-            <p class="subtitle">Powered by Amazon Bedrock & Claude 3 Sonnet</p>
+            <h1>
+                <i class="fab fa-flutter" style="color: #02569B;"></i>
+                Darponent.ai
+            </h1>
+            <p class="subtitle">Gerador de Código Dart & Flutter com IA</p>
+            <p class="powered-by">Powered by Amazon Bedrock & Claude 3 Sonnet</p>
             <div class="tech-stack">
                 <span class="tech-badge">
                     <i class="fas fa-robot"></i>
                     Amazon Q Developer CLI
                 </span>
-                <span class="tech-badge">
-                    <i class="fab fa-python"></i>
-                    Flask
+                <span class="tech-badge flutter-badge">
+                    <i class="fab fa-flutter"></i>
+                    Flutter
+                </span>
+                <span class="tech-badge dart-badge">
+                    <i class="fas fa-code"></i>
+                    Dart
                 </span>
                 <span class="tech-badge">
                     <i class="fab fa-aws"></i>
@@ -38,32 +46,66 @@
                 <div class="input-group">
                     <textarea 
                         id="promptInput" 
-                        placeholder="Descreva o código que você quer gerar... Ex: 'Crie uma função Python para calcular fibonacci'"
-                        rows="4"
+                        placeholder="Descreva o código Dart/Flutter que você quer gerar...
+
+Exemplos:
+• 'Crie um widget Flutter para um botão customizado'
+• 'Faça uma classe Dart para gerenciar estado'
+• 'Crie uma tela de login responsiva'
+• 'Implemente um ListView com cards'"
+                        rows="6"
                     ></textarea>
                     <button id="generateBtn" class="generate-btn">
-                        <i class="fas fa-magic"></i>
-                        Gerar Código
+                        <i class="fab fa-flutter"></i>
+                        Gerar Código Dart/Flutter
                     </button>
+                </div>
+                
+                <div class="examples-section">
+                    <h4><i class="fas fa-lightbulb"></i> Exemplos de Prompts:</h4>
+                    <div class="examples-grid">
+                        <button class="example-btn" onclick="setPrompt('Crie um widget Flutter para um card de produto com imagem, título, preço e botão de comprar')">
+                            <i class="fas fa-shopping-cart"></i>
+                            Card de Produto
+                        </button>
+                        <button class="example-btn" onclick="setPrompt('Implemente uma tela de login Flutter com validação de email e senha')">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Tela de Login
+                        </button>
+                        <button class="example-btn" onclick="setPrompt('Crie uma classe Dart para fazer requisições HTTP com tratamento de erro')">
+                            <i class="fas fa-network-wired"></i>
+                            HTTP Service
+                        </button>
+                        <button class="example-btn" onclick="setPrompt('Faça um widget Flutter de lista infinita com pull-to-refresh')">
+                            <i class="fas fa-list"></i>
+                            Lista Infinita
+                        </button>
+                    </div>
                 </div>
             </div>
 
             <div class="output-section">
                 <div class="output-header">
-                    <h3><i class="fas fa-code"></i> Código Gerado</h3>
+                    <h3><i class="fab fa-flutter"></i> Código Dart/Flutter Gerado</h3>
                     <button id="copyBtn" class="copy-btn" disabled>
                         <i class="fas fa-copy"></i>
                         Copiar
                     </button>
                 </div>
                 <div class="code-container">
-                    <pre id="codeOutput"><code id="generatedCode">O código gerado aparecerá aqui...</code></pre>
+                    <pre id="codeOutput"><code id="generatedCode" class="language-dart">// Seu código Dart/Flutter aparecerá aqui...
+// Darponent.ai - Especialista em Flutter & Dart
+
+void main() {
+  print('Bem-vindo ao Darponent.ai!');
+  print('Descreva o que você quer criar e deixe a IA fazer o resto.');
+}</code></pre>
                 </div>
             </div>
 
             <div id="loadingSpinner" class="loading-spinner" style="display: none;">
-                <div class="spinner"></div>
-                <p>Gerando código com IA...</p>
+                <div class="spinner flutter-spinner"></div>
+                <p>Gerando código Dart/Flutter com IA...</p>
             </div>
 
             <div id="errorMessage" class="error-message" style="display: none;"></div>
@@ -73,25 +115,26 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h4><i class="fas fa-trophy"></i> Hackathon 2025</h4>
-                    <p>Projeto desenvolvido para o Hackathon 2025</p>
+                    <p>Darponent.ai - Especialista em Flutter & Dart</p>
                 </div>
                 <div class="footer-section">
                     <h4><i class="fas fa-tools"></i> Desenvolvido com</h4>
                     <p>Amazon Q Developer CLI • Amazon Bedrock • Flask</p>
                 </div>
                 <div class="footer-section">
-                    <h4><i class="fas fa-brain"></i> IA Utilizada</h4>
-                    <p>Claude 3 Sonnet via Amazon Bedrock</p>
+                    <h4><i class="fab fa-flutter"></i> Focado em</h4>
+                    <p>Flutter • Dart • Mobile Development</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2025 - Gerador de Código com IA • Hackathon 2025</p>
+                <p>© 2025 - Darponent.ai • Hackathon 2025 • Powered by Amazon Bedrock</p>
             </div>
         </footer>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-dart.min.js"></script>
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 </html>

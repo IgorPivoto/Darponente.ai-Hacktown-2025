@@ -25,17 +25,28 @@ def generate_code():
         if not prompt:
             return jsonify({'error': 'Prompt não pode estar vazio'}), 400
         
-        # Prompt melhorado para geração de código
+        # Prompt especializado para Dart e Flutter
         enhanced_prompt = f"""
-        Você é um assistente especializado em programação. Gere código limpo, bem comentado e funcional baseado na seguinte solicitação:
+        Você é um especialista em desenvolvimento Dart e Flutter. Gere código limpo, bem comentado e funcional baseado na seguinte solicitação:
         
         Solicitação: {prompt}
         
-        Por favor, forneça apenas o código solicitado, sem explicações adicionais. O código deve ser:
+        IMPORTANTE: 
+        - Forneça APENAS código Dart/Flutter
+        - Use as melhores práticas do Flutter/Dart
+        - Inclua imports necessários quando relevante
+        - Adicione comentários explicativos
+        - Siga o padrão de nomenclatura do Dart (camelCase para variáveis, PascalCase para classes)
+        - Use widgets modernos e eficientes
+        - Considere responsividade quando aplicável
+        - Para widgets, use StatelessWidget ou StatefulWidget conforme apropriado
+        
+        O código deve ser:
         - Limpo e bem estruturado
         - Comentado quando necessário
         - Funcional e pronto para uso
-        - Seguindo as melhores práticas da linguagem
+        - Seguindo as convenções do Flutter/Dart
+        - Otimizado para performance
         """
         
         # Configuração da requisição para o Claude 3 Sonnet

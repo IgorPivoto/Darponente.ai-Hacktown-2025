@@ -1,24 +1,26 @@
-# 🏆 Gerador de Código com IA Amazon - Hackathon 2025
+# 🏆 Darponent.ai - Hackathon 2025
 
-> **Projeto desenvolvido para o Hackathon 2025 utilizando Amazon Q Developer CLI**
+> **Gerador de Código Dart & Flutter com IA - Desenvolvido para o Hackathon 2025 utilizando Amazon Q Developer CLI**
 
-Uma aplicação web inovadora que utiliza o Amazon Bedrock para gerar código automaticamente baseado em descrições em linguagem natural. Este projeto foi criado especialmente para demonstrar o poder da IA generativa da AWS no desenvolvimento de software.
+**Darponent.ai** é uma aplicação web especializada que utiliza o Amazon Bedrock para gerar código Dart e Flutter automaticamente baseado em descrições em linguagem natural. Este projeto foi criado especialmente para demonstrar o poder da IA generativa da AWS no desenvolvimento mobile.
 
 ## 🎯 Hackathon 2025
 
 Este projeto foi desenvolvido como parte do **Hackathon 2025**, demonstrando:
 - Integração avançada com serviços AWS
 - Uso do **Amazon Q Developer CLI** para desenvolvimento assistido por IA
-- Implementação de soluções inovadoras com IA generativa
+- Especialização em **Flutter & Dart** para desenvolvimento mobile
 - Interface moderna e intuitiva para geração de código
+- Foco em produtividade para desenvolvedores Flutter
 
 ## ✨ Características
 
-- 🤖 **IA Avançada**: Utiliza o Claude 3 Sonnet via Amazon Bedrock
-- 🎨 **Interface Moderna**: Design responsivo e intuitivo
-- 📋 **Cópia Fácil**: Botão para copiar código gerado
-- 🎯 **Syntax Highlighting**: Destaque de sintaxe automático
-- 🚀 **Rápido e Eficiente**: Respostas em tempo real
+- 🤖 **IA Especializada**: Claude 3 Sonnet otimizado para Dart/Flutter
+- 📱 **Foco Mobile**: Especializado em desenvolvimento Flutter
+- 🎨 **Interface Moderna**: Design responsivo com tema Flutter
+- 📋 **Exemplos Práticos**: Templates prontos para usar
+- 🎯 **Syntax Highlighting**: Destaque específico para Dart
+- 🚀 **Validação Inteligente**: Verifica se o prompt é relacionado a Flutter/Dart
 - 🏆 **Hackathon Ready**: Desenvolvido com Amazon Q Developer CLI
 
 ## 🛠️ Tecnologias Utilizadas
@@ -26,15 +28,21 @@ Este projeto foi desenvolvido como parte do **Hackathon 2025**, demonstrando:
 ### Backend
 - **Flask** (Python) - Framework web
 - **Amazon Bedrock** - Serviço de IA generativa
-- **Claude 3 Sonnet** - Modelo de linguagem avançado
+- **Claude 3 Sonnet** - Modelo de linguagem especializado
 - **Boto3** - SDK da AWS para Python
 
 ### Frontend
 - **HTML5** - Estrutura moderna
-- **CSS3** - Estilos responsivos com gradientes
-- **JavaScript** - Interatividade
-- **Prism.js** - Syntax highlighting
-- **Font Awesome** - Ícones
+- **CSS3** - Estilos responsivos com tema Flutter
+- **JavaScript** - Interatividade e validação
+- **Prism.js** - Syntax highlighting para Dart
+- **Font Awesome** - Ícones incluindo Flutter
+
+### Especialização
+- **Dart** - Linguagem de programação
+- **Flutter** - Framework de desenvolvimento mobile
+- **Material Design** - Padrões de UI/UX
+- **Widgets** - Componentes Flutter
 
 ### Desenvolvimento
 - **Amazon Q Developer CLI** - Assistente de desenvolvimento IA
@@ -125,27 +133,55 @@ A aplicação estará disponível em: `http://localhost:5000`
 
 3. **Copie o resultado**: Use o botão "Copiar" para usar o código
 
-## Exemplos de Prompts
+## 📱 Exemplos de Prompts
 
-- "Crie uma função JavaScript para validar email"
-- "Faça um algoritmo de ordenação em Python"
-- "Crie um componente React para um formulário de login"
-- "Escreva uma query SQL para buscar usuários ativos"
-- "Faça uma função em Java para calcular fatorial"
+### Widgets Flutter
+- "Crie um widget Flutter para um card de produto com imagem, título e preço"
+- "Faça um botão customizado com animação de loading"
+- "Implemente um widget de formulário de login com validação"
+- "Crie um AppBar personalizado com gradiente"
+
+### Telas e Navegação
+- "Implemente uma tela de splash screen animada"
+- "Crie navegação entre telas usando Navigator"
+- "Faça uma tela de perfil do usuário responsiva"
+- "Implemente bottom navigation bar com ícones"
+
+### Funcionalidades Dart
+- "Crie uma classe Dart para gerenciar estado da aplicação"
+- "Implemente um service para fazer requisições HTTP"
+- "Faça um modelo de dados com serialização JSON"
+- "Crie uma classe para validação de formulários"
+
+### Listas e Dados
+- "Implemente um ListView com pull-to-refresh"
+- "Crie um GridView responsivo com cards"
+- "Faça uma lista infinita com paginação"
+- "Implemente busca em tempo real numa lista"
+
+### Animações e UI
+- "Crie uma animação de transição entre telas"
+- "Implemente um loading spinner customizado"
+- "Faça um drawer lateral animado"
+- "Crie um sistema de tema dark/light"
 
 ## Estrutura do Projeto
 
 ```
-ai-code-generator/
-├── app.py              # Backend Flask
-├── requirements.txt    # Dependências Python
-├── .env               # Configurações (não versionar)
-├── README.md          # Este arquivo
+darponent-ai/
+├── app.py                    # Backend Flask especializado em Dart/Flutter
+├── requirements.txt          # Dependências Python
+├── .env                     # Configurações AWS (não versionar)
+├── .env.example             # Template de configurações
+├── README.md                # Este arquivo
+├── AMAZON_Q_DEVELOPER.md    # Documentação do Amazon Q CLI
+├── ROADMAP.md               # Planos futuros
 ├── templates/
-│   └── index.html     # Interface HTML
-└── static/
-    ├── style.css      # Estilos CSS
-    └── script.js      # JavaScript frontend
+│   └── index.html           # Interface HTML com tema Flutter
+├── static/
+│   ├── style.css           # Estilos CSS com cores Flutter
+│   └── script.js           # JavaScript com validação Dart/Flutter
+└── venv/                   # Ambiente virtual Python
 ```
 
 ## Tecnologias Utilizadas
