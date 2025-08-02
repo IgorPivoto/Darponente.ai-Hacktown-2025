@@ -4,7 +4,7 @@
 
 1. Acesse: https://github.com/new
 2. **Repository name**: `darponent-ai-hackathon-2025`
-3. **Description**: `🏆 Darponent.ai - Flutter & Dart Code Generator built for Hackathon 2025 using Amazon Q Developer CLI, Amazon Bedrock & Claude 3 Sonnet`
+3. **Description**: `🏆 Darponent.ai - Flutter & DarHacktown 2025or built for Hackathon 2025 using Amazon Q Developer CLI, Amazon Bedrock & Claude 3 Sonnet`
 4. **Visibility**: Public ✅
 5. **NÃO** marque "Add a README file" (já temos um)
 6. **NÃO** marque "Add .gitignore" (já temos um)
@@ -42,7 +42,7 @@ No GitHub, vá em Settings > General > Topics e adicione:
 - `flutter-widgets`
 - `dart-programming`
 
-### Configurar README
+### ConfiguraHacktown 2025
 O README já está otimizado com:
 - ✅ Branding Darponent.ai
 - ✅ Foco em Flutter & Dart
@@ -65,7 +65,7 @@ O README já está otimizado com:
 3. Crie uma pasta `screenshots/`
 4. Adicione as imagens ao README
 
-### Criar Releases
+### Criar ReleasesHacktown 2025
 1. Vá em "Releases" > "Create a new release"
 2. **Tag**: `v1.0.0`
 3. **Title**: `🏆 Darponent.ai v1.0.0 - Hackathon 2025`
@@ -80,7 +80,7 @@ O README já está otimizado com:
 - Flutter-themed responsive UI
 - Example templates for common Flutter tasks
 - Real-time syntax highlighting for Dart
-
+Hacktown 2025
 🤖 Built with Amazon Q Developer CLI
 🏆 Created for Hackathon 2025
 ```
@@ -105,7 +105,7 @@ Seu repositório Darponent.ai terá:
 
 ## 📱 Comandos Resumidos
 
-```bash
+```bashHacktown 2025
 # Navegar para o projeto
 cd /mnt/c/Users/igorp/ai-code-generator
 

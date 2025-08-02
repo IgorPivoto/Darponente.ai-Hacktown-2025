@@ -1,4 +1,4 @@
-# 🗺️ Roadmap - AI Code Generator Hackathon 2025
+# 🗺️ Roadmap - AI Code Generator Hacktown 2025
 
 ## 🎯 Versão Atual (v1.0.0)
 - ✅ Integração com Amazon Bedrock (Claude 3 Sonnet)
@@ -110,7 +110,7 @@
 - [ ] **Reports**: Relatórios automatizados
 - [ ] **Alerts**: Sistema de alertas
 
-## 🏆 Hackathon 2025 - Próximos Passos
+## 🏆 Hacktown 2025 - Próximos Passos
 
 ### Apresentação
 - [ ] **Demo video**: Vídeo demonstrativo
@@ -150,4 +150,4 @@
 
 **Este roadmap é um documento vivo e será atualizado conforme o projeto evolui. Contribuições e sugestões são sempre bem-vindas!**
 
-*Última atualização: Hackathon 2025*
+*Última atualização: Hacktown 2025*

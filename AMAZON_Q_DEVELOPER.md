@@ -149,7 +149,7 @@ Este projeto demonstra que o **Amazon Q Developer CLI** não substitui o desenvo
 - **Melhora** a qualidade do código
 - **Facilita** o aprendizado de novas tecnologias
 
-## 🏆 Conclusão para o Hackathon 2025
+## 🏆 Conclusão para o Hacktown 2025
 
 O uso do Amazon Q Developer CLI neste projeto prova que:
 

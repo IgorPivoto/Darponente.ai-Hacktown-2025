@@ -137,7 +137,7 @@ def test_flutter_validation():
     print("🎯 Validação de prompts testada!")
 
 if __name__ == "__main__":
-    print("🏆 Darponent.ai - Teste de Integração Hackathon 2025")
+    print("🏆 Darponent.ai - Teste de Integração Hacktown 2025")
     print("📱 Especialista em Flutter & Dart com Amazon Bedrock")
     print("=" * 70)
     
@@ -152,7 +152,7 @@ if __name__ == "__main__":
         print("🚀 Você pode executar a aplicação com:")
         print("   python app.py")
         print("\n📱 Acesse: http://localhost:5000")
-        print("🎯 Pronto para o Hackathon 2025!")
+        print("🎯 Pronto para o Hacktown 2025!")
     else:
         print("\n🔧 Corrija os erros acima antes de executar a aplicação.")
         print("📚 Consulte a documentação em README.md")

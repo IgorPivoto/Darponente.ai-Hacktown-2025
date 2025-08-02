@@ -1,12 +1,12 @@
-# 🏆 Darponent.ai - Hackathon 2025
+# 🏆 Darponent.ai - Hacktown 2025
 
-> **Gerador de Código Dart & Flutter com IA - Desenvolvido para o Hackathon 2025 utilizando Amazon Q Developer CLI**
+> **Gerador de Código Dart & Flutter com IA - Desenvolvido para o Hacktown 2025 utilizando Amazon Q Developer CLI**
 
 **Darponent.ai** é uma aplicação web especializada que utiliza o Amazon Bedrock para gerar código Dart e Flutter automaticamente baseado em descrições em linguagem natural. Este projeto foi criado especialmente para demonstrar o poder da IA generativa da AWS no desenvolvimento mobile.
 
-## 🎯 Hackathon 2025
+## 🎯 Hacktown 2025
 
-Este projeto foi desenvolvido como parte do **Hackathon 2025**, demonstrando:
+Este projeto foi desenvolvido como parte do **Hacktown 2025**, demonstrando:
 - Integração avançada com serviços AWS
 - Uso do **Amazon Q Developer CLI** para desenvolvimento assistido por IA
 - Especialização em **Flutter & Dart** para desenvolvimento mobile
@@ -220,7 +220,7 @@ Consulte a [calculadora de preços AWS](https://calculator.aws) para estimativas
 - Use IAM roles em produção ao invés de access keys
 - Implemente rate limiting para uso em produção
 
-## 🏆 Hackathon 2025
+## 🏆 Hacktown 2025
 
 ### Objetivos do Projeto
 - Demonstrar o poder da IA generativa da AWS
@@ -237,7 +237,7 @@ Consulte a [calculadora de preços AWS](https://calculator.aws) para estimativas
 
 ## 🤝 Contribuição
 
-Este projeto foi desenvolvido para o **Hackathon 2025** com foco em:
+Este projeto foi desenvolvido para o **Hacktown 2025** com foco em:
 1. Inovação em IA generativa
 2. Integração com serviços AWS
 3. Experiência do usuário
@@ -258,9 +258,9 @@ Este projeto é open source e está disponível sob a licença MIT.
 
 - **Amazon Web Services** pelos serviços de IA generativa
 - **Amazon Q Developer CLI** pelo suporte no desenvolvimento
-- **Hackathon 2025** pela oportunidade de inovação
+- **Hacktown 2025** pela oportunidade de inovação
 - **Comunidade AWS** pelo suporte e documentação
 
 ---
 
-**Desenvolvido com ❤️ para o Hackathon 2025 usando Amazon Q Developer CLI**
+**Desenvolvido com ❤️ para o Hacktown 2025 usando Amazon Q Developer CLI**
